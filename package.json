@@ -1,0 +1,16 @@
+{
+  "name": "codx-studio-v2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "validate": "python scripts/validate_and_generate.py",
+    "dev": "python scripts/validate_and_generate.py && vite",
+    "build": "python scripts/validate_and_generate.py && tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

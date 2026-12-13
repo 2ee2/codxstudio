@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoDx-Studio | هندسة البرمجيات والأنظمة وخوادم FiveM وMinecraft</title>
+  <meta name="description" content="استوديو CoDx-Studio: برمجة وتصميم المواقع والتطبيقات والأنظمة، خوادم FiveM وMinecraft، ومشاريع التخرج بمختلف تخصصاتها.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CoDx-Studio | Your Idea. Our Code.">
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CoDx-Studio",
+    "alternateName": ["CodxStudio", "CoDx Studio"],
+    "foundingDate": "2026-10-16",
+    "slogan": "Your Idea. Our Code.",
+    "sameAs": [
+      "https://www.facebook.com/share/19dCSnzqND/?mibextid=wwXIfr",
+      "https://www.instagram.com/codxstudio/",
+      "https://t.me/CodxStudio",
+      "https://www.tiktok.com/@codx1studio"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <canvas id="cosmic-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="lang-strip">
+      <div class="container lang-strip-inner">
+        <span class="mono" style="font-size:0.75rem;color:var(--text-muted)">CoDx-Studio • Multi-Lang</span>
+        <div id="lang-switcher" class="lang-switcher" role="group" aria-label="Language Selector"></div>
+      </div>
+    </div>
+
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">
+        <img src="./logo.svg" alt="CoDx-Studio Logo" width="38" height="38">
+        <span>CoDx-Studio</span>
+      </a>
+      <button id="mobile-menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-label="Menu">☰</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a id="nav-home" href="#top">الرئيسية</a></li>
+        <li><a id="nav-services" href="#services">الخدمات</a></li>
+        <li><a id="nav-progwork" href="#programming-work">أعمال البرمجة</a></li>
+        <li><a id="nav-fivemwork" href="#fivem-work">أعمال FiveM</a></li>
+        <li><a id="nav-simulator" href="#simulator">محاكي FiveM</a></li>
+        <li><a id="nav-packages" href="#packages">الباقات</a></li>
+        <li><a id="nav-articles" href="#articles">المقالات</a></li>
+        <li><a id="nav-contact" class="nav-cta" href="#channels">تواصل معنا</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <span id="hero-eyebrow" class="eyebrow mono">YOUR IDEA. OUR CODE. • CODE BEYOND LIMITS</span>
+        <h1>
+          <span id="hero-title-before">نحوّل أفكارك إلى</span>
+          <span id="hero-title-gradient" class="gradient-text">منصات رقمية وأنظمة استثنائية</span>
+          <span id="hero-title-after">بأحدث لغات البرمجة</span>
+        </h1>
+        <p id="hero-subtitle" class="hero-lead"></p>
+        <div class="hero-actions">
+          <a id="hero-cta-primary" class="btn btn-primary" href="#programming-work">استكشف أعمالنا في البرمجة</a>
+          <a id="hero-cta-secondary" class="btn btn-secondary" href="https://t.me/CodxStudio" target="_blank" rel="noopener noreferrer">تواصل عبر تيليغرام</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="services-title"></h2>
+          <p id="services-subtitle"></p>
+        </div>
+        <div id="services-grid" class="bento-grid"></div>
+      </div>
+    </section>
+
+    <section id="programming-work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span id="progwork-badge" class="chip-tag mono"></span>
+          <h2 id="progwork-title"></h2>
+          <p id="progwork-subtitle"></p>
+        </div>
+        <div id="progwork-grid" class="bento-grid"></div>
+      </div>
+    </section>
+
+    <section id="fivem-work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span id="fivemwork-badge" class="chip-tag mono"></span>
+          <h2 id="fivemwork-title"></h2>
+          <p id="fivemwork-subtitle"></p>
+        </div>
+
+        <div class="fivem-showcase">
+          <div class="reel-frame-card">
+            <div class="reel-embed-wrap">
+              <iframe
+                src="https://www.instagram.com/reel/Dg4W732NVsN/embed/"
+                title="CoDx-Studio FiveM Hallucination System Showcase Reel"
+                loading="lazy"
+                allowtransparency="true"
+                allowfullscreen="true"
+              ></iframe>
+            </div>
+            <small id="fivem-reel-note" class="reel-note mono"></small>
+          </div>
+
+          <div class="fivem-explain-card">
+            <h3 id="fivem-video-title"></h3>
+            <p id="fivem-video-desc"></p>
+            <ul id="fivem-video-points" class="tier-features"></ul>
+            <div class="fivem-video-actions">
+              <a id="fivem-watch-ig" class="btn btn-primary" href="https://www.instagram.com/codxstudio/reel/Dg4W732NVsN/" target="_blank" rel="noopener noreferrer"></a>
+              <a id="fivem-watch-fb" class="btn btn-secondary" href="https://www.facebook.com/share/19dCSnzqND/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"></a>
+            </div>
+          </div>
+        </div>
+
+        <div id="fivem-other-grid" class="bento-grid" style="margin-top:1.25rem"></div>
+      </div>
+    </section>
+
+    <section id="simulator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span id="sim-badge" class="chip-tag mono"></span>
+          <h2 id="sim-title"></h2>
+          <p id="sim-subtitle"></p>
+        </div>
+        <div class="sim-shell">
+          <div class="sim-panel">
+            <div class="control-group">
+              <span id="sim-zone-label" class="control-label"></span>
+              <div id="sim-zones" class="choice-row"></div>
+            </div>
+            <div class="control-group">
+              <span id="sim-scenario-label" class="control-label"></span>
+              <div id="sim-scenarios" class="choice-row"></div>
+            </div>
+            <div class="control-group">
+              <label for="sim-intensity" id="sim-intensity-label" class="control-label"></label>
+              <div class="slider-row">
+                <input id="sim-intensity" type="range" min="25" max="100" value="75">
+                <span id="sim-intensity-val" class="mono">75%</span>
+              </div>
+            </div>
+            <label class="toggle-row">
+              <input id="sim-audio-toggle" type="checkbox" checked>
+              <span id="sim-audio-label"></span>
+            </label>
+            <div class="sim-actions">
+              <button id="sim-trigger-btn" class="btn btn-primary" type="button"></button>
+              <button id="sim-reset-btn" class="btn btn-secondary" type="button"></button>
+            </div>
+          </div>
+
+          <div class="sim-stage">
+            <div id="sim-viewport" class="sim-viewport" data-scenario="heist">
+              <div class="sim-hud-top mono">
+                <span>FIVEM RP • CODX_HALLUCINATION</span>
+                <span id="sim-active-coords"></span>
+              </div>
+              <div class="sim-hud-center">
+                <strong id="sim-active-effect"></strong>
+                <span id="sim-status-log" class="sim-status"></span>
+              </div>
+            </div>
+            <div class="payload-box">
+              <span id="sim-payload-title" class="control-label"></span>
+              <pre id="sim-payload-code" class="mono"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="codelab" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="codelab-title"></h2>
+          <p id="codelab-subtitle"></p>
+        </div>
+        <div class="ide-shell">
+          <div class="ide-header">
+            <div id="codelab-tabs" class="ide-tabs"></div>
+            <div style="display:flex;align-items:center;gap:0.75rem">
+              <span id="codelab-filename" class="mono" style="font-size:0.78rem;color:var(--text-muted)"></span>
+              <button id="codelab-copy-btn" class="btn btn-secondary btn-sm" type="button"></button>
+            </div>
+          </div>
+          <div class="code-body">
+            <pre><code id="codelab-code" class="mono"></code></pre>
+          </div>
+          <div class="ide-terminal">
+            <span id="codelab-output-label" class="ide-terminal-label mono"></span>
+            <pre id="codelab-output" class="mono"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="packages-title"></h2>
+          <p id="packages-subtitle"></p>
+        </div>
+        <div id="packages-grid" class="bento-grid"></div>
+      </div>
+    </section>
+
+    <section id="articles" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="articles-title"></h2>
+          <p id="articles-subtitle"></p>
+        </div>
+        <div id="articles-grid" class="bento-grid"></div>
+      </div>
+    </section>
+
+    <section id="channels" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="channels-title"></h2>
+          <p id="channels-subtitle"></p>
+        </div>
+        <div id="channels-grid" class="bento-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="article-modal" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <div>
+        <span id="modal-tag" class="chip-tag mono"></span>
+        <h2 id="modal-title" style="margin:0 0 0.3rem"></h2>
+        <small id="modal-date" style="color:var(--text-muted)"></small>
+      </div>
+      <button id="modal-close-btn" class="btn btn-secondary btn-sm" type="button"></button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-rights"></span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
